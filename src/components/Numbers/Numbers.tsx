@@ -1,4 +1,5 @@
 import './Numbers.css'
+
 interface Props{
     number:number;
 }

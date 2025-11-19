@@ -6,16 +6,16 @@ const App = () => {
 const [number, setNumber] = useState<number[]>([5, 11, 16, 23, 32]);
 
 const generateNumber = () => {
-  let numbers: number[] = []
+  let numbers: number[] = [];
+
   while (numbers.length < 5){
-    const random = Math.floor(Math.random() * 36) + 5;
+    const random = Math.floor(Math.random() * 32) + 5;
     if(!numbers.includes(random)){
       numbers.push(random)
     }
   }
   numbers.sort((a,b) => a - b);
   setNumber(numbers)
-
 }
 
   return (

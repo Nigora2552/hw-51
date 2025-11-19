@@ -3,6 +3,16 @@
   margin: 0 auto;
   padding: 2rem;
   text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+.btn{
+  align-self: center;
+  margin-bottom: 25px;
+  padding: 5px;
+  background: transparent;
+  border-radius: 5px;
+  border: 1px solid #ccc;
 }
 
 .logo {
